@@ -39,3 +39,28 @@ nav ul li a {
 nav ul li a:hover {
     color: #c1121f;
 }
+
+.logo img {
+    height: 200px;
+    width: 200px;
+    margin-right: 50px;
+    object-fit: contain;
+}
+
+.Hero Banner {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+height: 90vh;
+display: ;flex: ;
+justify-content: center;
+align-items: center;
+
+text-align: center;
+color: bisque;
+    padding: 20px;
+}
+
+.hero-content{
+    max-width: 800px;
+}
